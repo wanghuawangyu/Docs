@@ -8,7 +8,7 @@
 
 ## 输入
 - 校验报告路径：`validation.md`
-- 待校验文档集：{{REQUIREMENT_NAME:需求目录下已存在的 `proposal.md`、`design.md`、`tasks.md`、`use-case.md`、`test-case.md`，以及拆分产生的 `proposal-<xxx>.md`}}
+- 待校验文档集：【{{REQUIREMENT_NAME:需求目录}}】下已存在的 `proposal.md`、`design.md`、`tasks.md`、`use-case.md`、`test-case.md`，以及拆分产生的 `proposal-<xxx>.md`
 - 人工确认策略：方案不明确的地方需要人工确认，方案明确的地方自动确认。
 
 ## 变量
