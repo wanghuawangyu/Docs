@@ -1,0 +1,12 @@
+## 需求：
+当前比较成熟、使用量比较多（或者github上start比较多的），“CLI-Native Agent Orchestration”模式的工具推荐。
+## 输出：
+- 以渲染后的markdown表格格式输出。
+- 表格列(从左到右)：工具名称，Star数，主要开发语言，类型定位，部署方式，触发方式，AI能力，适合人群，官方地址
+- `star数`列：如果是github的项目，则把star数一起标记出来，如果是非github的项目，则填`-`。
+- 输出样例:
+```markdown
+|工具名称|Star数|主要开发语言|类型定位|部署方式|触发方式|AI能力|适合人群|官方地址|
+|-|-|-|-|-|-|-|-|-|
+|n8n|154.3k|rust|通用工作流自动化 + AI 节点|开源可自托管 / 云端|Schedule、Webhook、App 事件|内置 LLM 节点、LangChain 集成|需要大量 SaaS 集成的运维/IT 团队|shipgarden.com|
+```
